@@ -2,6 +2,8 @@
 
 An ATAK-compatible mobile-first tactical dashboard for real-time signal identification and threat alerting. Acts as a **vendor-agnostic data layer** bridging raw sensor data and the Common Operating Picture (COP).
 
+**Platform:** Android app (via Capacitor) — runs as a native app, not in a browser. Publishes to Google Play.
+
 ## Features
 
 - **Permission levels (TS, S, C, U)** — Row and column-level classification; permissions propagate across joins (MAX) and unions (per-row)
@@ -17,7 +19,16 @@ npm install
 npm run dev
 ```
 
-Open in a browser (mobile viewport recommended). Install as PWA for standalone use on tactical tablets.
+Open in a browser for development. For the Android app:
+
+```bash
+npm run cap:sync      # Build web app and copy to Android
+npm run cap:android   # Open in Android Studio
+```
+
+Then in Android Studio: build a signed APK/AAB and publish to Google Play.
+
+**Requirements:** Android Studio with Android SDK. Set `ANDROID_HOME` or create `android/local.properties` with `sdk.dir=/path/to/android-sdk`.
 
 ## Project Structure
 

@@ -7,6 +7,7 @@ import { fileURLToPath } from 'url'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
+  base: './', // Required for Capacitor - relative paths load in native WebView
   plugins: [
     react(),
     VitePWA({

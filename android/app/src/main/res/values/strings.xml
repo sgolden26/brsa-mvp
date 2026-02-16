@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BRSA Tactical Dashboard</string>
+    <string name="title_activity_main">BRSA Tactical Dashboard</string>
+    <string name="package_name">com.brsa.tactical</string>
+    <string name="custom_url_scheme">com.brsa.tactical</string>
+</resources>
