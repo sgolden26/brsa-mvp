@@ -1,0 +1,50 @@
+:root {
+  /* Tactical dark theme - low signature, readable in field */
+  --color-bg: #0d1b2a;
+  --color-bg-elevated: #1b263b;
+  --color-bg-card: #415a77;
+  --color-primary: #4cc9f0;
+  --color-accent: #e0e1dd;
+  --color-threat-high: #ff6b6b;
+  --color-threat-med: #ffd93d;
+  --color-threat-low: #6bcb77;
+  --color-text: #e0e1dd;
+  --color-text-muted: #778da9;
+  --color-border: #415a77;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  --font-sans: system-ui, -apple-system, sans-serif;
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select {
+  font-family: inherit;
+}

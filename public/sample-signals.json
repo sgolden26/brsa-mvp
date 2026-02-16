@@ -1,0 +1,26 @@
+[
+  {
+    "id": "vendor-1",
+    "frequency": "2450.5 MHz",
+    "signalType": "COMM",
+    "strength": 78,
+    "bearing": 145,
+    "classification": "S",
+    "threatLevel": "med"
+  },
+  {
+    "freq": 3100,
+    "type": "RADAR",
+    "signal_strength": 92,
+    "bearing": 270,
+    "threat_level": "high"
+  },
+  {
+    "frequency": "1800.0 MHz",
+    "signalType": "GPS-Spoof",
+    "strength": 65,
+    "bearing": 45,
+    "classification": "C",
+    "threatLevel": "low"
+  }
+]

@@ -1,0 +1,80 @@
+.streams-page {
+  max-width: 700px;
+}
+
+.streams-page h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.streams-page .subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.streams-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.stream-card {
+  padding: 1rem;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.stream-card.active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px rgba(76, 201, 240, 0.2);
+}
+
+.stream-card.restricted {
+  opacity: 0.7;
+}
+
+.stream-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.stream-name {
+  font-weight: 600;
+}
+
+.stream-source {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.stream-restricted {
+  font-size: 0.8rem;
+  color: var(--color-threat-med);
+  margin: 0;
+}
+
+.btn-toggle {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  border: 1px solid var(--color-border);
+}
+
+.btn-toggle.on {
+  background: var(--color-primary);
+  color: var(--color-bg);
+  border-color: var(--color-primary);
+}
+
+.btn-toggle.off {
+  background: transparent;
+  color: var(--color-text);
+}
+
+.btn-toggle.off:hover {
+  background: var(--color-bg-card);
+}

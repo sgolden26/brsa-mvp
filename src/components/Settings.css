@@ -1,0 +1,160 @@
+.settings-page {
+  max-width: 600px;
+}
+
+.settings-page h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+}
+
+.settings-section {
+  margin-bottom: 2rem;
+}
+
+.settings-section h2 {
+  font-size: 1rem;
+  color: var(--color-primary);
+  margin: 0 0 0.75rem 0;
+}
+
+.settings-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.settings-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.settings-list li:last-child {
+  border-bottom: none;
+}
+
+.settings-section .hint {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.location-cards {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.location-card {
+  padding: 0.75rem 1rem;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.loc-name {
+  font-weight: 600;
+}
+
+.loc-max {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.permission-model {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.permission-model p {
+  margin: 0 0 0.75rem 0;
+}
+
+.permission-model p:last-child {
+  margin-bottom: 0;
+}
+
+.add-source-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.add-source-form input,
+.add-source-form select {
+  padding: 0.5rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  min-width: 0;
+}
+
+.add-source-form input:first-of-type {
+  flex: 0 0 140px;
+}
+
+.add-source-form input:nth-of-type(2) {
+  flex: 1;
+  min-width: 120px;
+}
+
+.add-source-form button {
+  padding: 0.5rem 1rem;
+  background: var(--color-primary);
+  color: var(--color-bg);
+  border: none;
+  border-radius: 6px;
+}
+
+.sources-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.source-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.source-name {
+  font-weight: 600;
+}
+
+.source-url {
+  flex: 1;
+  min-width: 100px;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.btn-remove {
+  padding: 0.25rem 0.5rem;
+  background: transparent;
+  color: var(--color-threat-high);
+  border: 1px solid var(--color-threat-high);
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.demo-toggle {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.add-source-form code,
+.settings-section code {
+  background: var(--color-bg);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+  font-size: 0.85em;
+}
